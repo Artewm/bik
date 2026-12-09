@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симптомы</title>
+     <link rel="stylesheet" href="../css/style.css?v=6">
+    <!-- SIV~ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- SIV+ Возвращено исходное подключение без новых файлов -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="../images/logoico.ico" type="image/x-icon">
+    <script src="../js/script.js?v=6" defer></script>
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="../index.html" class="logo">
+            <img src="../images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+            </a>
+            <nav class="nav">
+                <!-- SIV+ Навигация с разделами: услуги и цены, врачи, акции, симптомы, контакты -->
+                <ul class="nav__list">
+                    <li><a href="#procedures" class="nav__link">Услуги</a></li>
+                    <li><a href="./price.html" class="nav__link">Цены</a></li>
+                    <li><a href="#specialists" class="nav__link">Врачи</a></li>
+                    <!-- <li><a href="#sale" class="nav__link">Акции</a></li> -->
+                    <li><a href="#" class="nav__link">Симптомы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <!-- SIV~ -->
+            </nav>
+            <a href="tel:+73537350003" class="btn btn--primary header__btn">Записаться на приём</a>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SIV+ Раздел «Симптомы»: к кому обратиться, если не знаете специалиста -->
+    <section class="symptoms section section--alt" id="symptoms">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Симптомы: к кому обратиться</h2>
+                <p class="section-subtitle">Не знаете, к какому врачу записаться? Найдите, что вас беспокоит, — подскажем специалиста</p>
+            </div>
+            <div class="symptoms__chips" role="group" aria-label="Фильтр симптомов по алфавиту">
+                    <button type="button" class="symptoms__chip is-active" data-filter="all">Все</button>
+                    <button type="button" class="symptoms__chip" data-filter="Б">Б</button>
+                    <button type="button" class="symptoms__chip" data-filter="В">В</button>
+                    <button type="button" class="symptoms__chip" data-filter="Г">Г</button>
+                    <button type="button" class="symptoms__chip" data-filter="Ж">Ж</button>
+                    <button type="button" class="symptoms__chip" data-filter="К">К</button>
+                    <button type="button" class="symptoms__chip" data-filter="Н">Н</button>
+                    <button type="button" class="symptoms__chip" data-filter="О">О</button>
+                    <button type="button" class="symptoms__chip" data-filter="П">П</button>
+                    <button type="button" class="symptoms__chip" data-filter="С">С</button>
+                    <button type="button" class="symptoms__chip" data-filter="Т">Т</button>
+                    <button type="button" class="symptoms__chip" data-filter="Ш">Ш</button>
+            </div>
+            <div class="symptoms__grid">
+                <div class="symptom-item" data-letter="Б">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Боль в спине</h3>
+                        <p class="symptom-item__desc">остеохондроз, миофасциальный синдром, протрузии</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Б">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Боль в шее</h3>
+                        <p class="symptom-item__desc">шейный остеохондроз, головные боли напряжения</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Б">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Боль в горле</h3>
+                        <p class="symptom-item__desc">фарингит, тонзиллит, ОРВИ</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Б">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Боль в колене</h3>
+                        <p class="symptom-item__desc">артроз, повреждения мениска, спортивные травмы</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Травматолог-ортопед</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Б">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Боль в суставах</h3>
+                        <p class="symptom-item__desc">артрит, артроз, периартрит, травмы</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Травматолог-ортопед</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="В">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Выпадение волос</h3>
+                        <p class="symptom-item__desc">дефицит железа, витамина D, гормональные нарушения</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="В">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Высокое или низкое давление</h3>
+                        <p class="symptom-item__desc">гипертония, гипотония, перепады АД</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Г">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Головная боль</h3>
+                        <p class="symptom-item__desc">мигрень, головная боль напряжения, сосудистая боль</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Г">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Головокружение</h3>
+                        <p class="symptom-item__desc">вертебрально-базилярная недостаточность, анемия</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Ж">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Жажда и сухость во рту</h3>
+                        <p class="symptom-item__desc">сахарный диабет, нарушения углеводного обмена</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="К">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Кашель</h3>
+                        <p class="symptom-item__desc">бронхит, ларингит, пневмония, аллергический кашель</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="К">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Колебания веса</h3>
+                        <p class="symptom-item__desc">ожирение, похудение, нарушения обмена веществ</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="К">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Кома в горле</h3>
+                        <p class="symptom-item__desc">щитовидная железа, гастрит, тревожность</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Н">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Нарушения сна</h3>
+                        <p class="symptom-item__desc">бессонница, частые пробуждения, дневная сонливость</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Н">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Нарушения менструального цикла</h3>
+                        <p class="symptom-item__desc">нерегулярный цикл, отсутствие менструации</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="О">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Одышка</h3>
+                        <p class="symptom-item__desc">сердце, лёгкие, анемия, избыточный вес</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="О">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Онемение рук и ног</h3>
+                        <p class="symptom-item__desc">остеохондроз, туннельный синдром, ишиас</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="О">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Отёки</h3>
+                        <p class="symptom-item__desc">сердце, почки, сосуды, варикоз</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="П">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Постоянная усталость</h3>
+                        <p class="symptom-item__desc">анемия, авитаминоз, гипотиреоз, стресс</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="П">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Повышенная температура без причины</h3>
+                        <p class="symptom-item__desc">инфекции, воспалительные процессы</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="С">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Сухость кожи и ломкость ногтей</h3>
+                        <p class="symptom-item__desc">гипотиреоз, дефицит витаминов и микроэлементов</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Эндокринолог</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="С">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Слабость и быстрая утомляемость</h3>
+                        <p class="symptom-item__desc">анемия, дефицит витаминов, нарушения сна</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Т">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Тахикардия и сердцебиение</h3>
+                        <p class="symptom-item__desc">аритмия, анемия, избыток кофеина</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Терапевт</span>
+                    </div>
+                </div>
+                <div class="symptom-item" data-letter="Ш">
+                    <div class="symptom-item__text">
+                        <h3 class="symptom-item__title">Шум в ушах</h3>
+                        <p class="symptom-item__desc">остеохондроз, анемия, гипертония</p>
+                        <span class="symptom-item__doctor"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Невролог</span>
+                    </div>
+                </div>
+            </div>
+            <p class="symptoms__disclaimer">Информация носит справочный характер и не заменяет консультацию врача. При острых состояниях, сильной боли и высокой температуре вызывайте скорую помощь (103 или 112).</p>
+        </div>
+    </section>
+    <!-- SIV~ -->
+     <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <!-- <span class="logo__icon"><i class="fa-solid fa-staff-snake"></i></span>
+                    <div class="logo__text">
+                        <span class="logo__title">КиБ</span>
+                        <span class="logo__subtitle">Медицинский центр</span>
+                    </div> -->
+            <img src="../images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+
+                </a>
+                <p>Врачи, которые живут и работают в вашем городе</p>
+            </div>
+            <div class="footer__links">
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="#specialists">Терапевт</a></li>
+                    <li><a href="#specialists">Невролог</a></li>
+                    <!-- SIV+ ДОБАВЛЕНЫ: Эндокринолог, Травматолог, УЗИ -->
+                    <li><a href="#specialists">Эндокринолог</a></li>
+                    <li><a href="#specialists">Травматолог-ортопед</a></li>
+                    <li><a href="#procedures">УЗИ диагностика</a></li>
+                    <!-- SIV~ -->
+                    <!-- SIV+ УДАЛЁН: Педиатр -->
+                    <!-- <li><a href="#specialists">Педиатр</a></li> -->
+                    <!-- SIV~ -->
+                    <li><a href="#procedures">Процедурный кабинет</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Пациентам</h4>
+                <ul>
+                    <li><a href="#procedures">Цены</a></li>
+                    <!-- SIV+ Дополнены ссылки на разделы акций, симптомов и лицензии -->
+                    <li><a href="#sale">Акции</a></li>
+                    <li><a href="#symptoms">К кому обратиться по симптомам</a></li>
+                    <li><a href="#license">Лицензия и документы</a></li>
+                    <!-- SIV~ -->
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__social">
+                <h4>Свяжитесь с нами</h4>
+                <div class="social-links">
+                    <!-- SIV+ Социальные сети: MAX (официальный знак, монохром, currentColor), Одноклассники, ВКонтакте -->
+                    <a href="https://max.ru/join/7bw8VTGzlQnMw1NtPmfU-nCfPFy2UqoZd1546-3zHPE" target="_blank" rel="noopener noreferrer" aria-label="MAX"><svg class="social-links__max" width="20" height="20" viewBox="0 0 1000 1000" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M508.211 878.328c-75.007 0-109.864-10.95-170.453-54.75-38.325 49.275-159.686 87.783-164.979 21.9 0-49.456-10.95-91.248-23.36-136.873-14.782-56.21-31.572-118.807-31.572-209.508 0-216.626 177.754-379.597 388.357-379.597 210.785 0 375.947 171.001 375.947 381.604.707 207.346-166.595 376.118-373.94 377.224m3.103-571.585c-102.564-5.292-182.499 65.7-200.201 177.024-14.6 92.162 11.315 204.398 33.397 210.238 10.585 2.555 37.23-18.98 53.837-35.587a189.8 189.8 0 0 0 92.71 33.032c106.273 5.112 197.08-75.794 204.215-181.95 4.154-106.382-77.67-196.486-183.958-202.574Z"/></svg></a>
+                    <a href="https://ok.ru/group/70000053690931" target="_blank" rel="noopener noreferrer" aria-label="Одноклассники"><i class="fa-brands fa-odnoklassniki"></i></a>
+                    <a href="https://vk.com/kib_orsk" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><i class="fa-brands fa-vk"></i></a>
+                    <!-- SIV~ -->
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <!-- SIV+ Реквизиты и лицензия в подвале -->
+                <p>&copy; 2026 ООО «Медицинский центр КИБ» (ООО «МЦКБ») · ИНН 5614092059 · ОГРН 1265600001930</p>
+                <p class="footer__license">Лицензия № Л041-01022-56/08453026 от 26.11.2026 · Минздрав Оренбургской области · <a href="#license">Лицензия и документы</a></p>
+                <!-- SIV~ -->
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

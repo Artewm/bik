@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены</title>
+     <link rel="stylesheet" href="../css/style.css?v=6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="../images/logoico.ico" type="image/x-icon">
+    <script src="../js/priceList.js?v=6" defer></script>
+    <script src="../js/script.js?v=6" defer></script>
+    
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="../index.html" class="logo">
+            <img src="../images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+            </a>
+            <nav class="nav">
+                <!-- SIV+ Навигация с разделами: услуги и цены, врачи, акции, симптомы, контакты -->
+                <ul class="nav__list">
+                    <li><a href="../index.html" class="nav__link">Услуги</a></li>
+                    <li><a href="#" class="nav__link">Цены</a></li>
+                    <li><a href="../index.html" class="nav__link">Врачи</a></li>
+                    <!-- <li><a href="../index.html" class="nav__link">Акции</a></li> -->
+                    <li><a href="./symptoms.html" class="nav__link">Симптомы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <!-- SIV~ -->
+            </nav>
+            <a href="tel:+73537350003" class="btn btn--primary header__btn">Записаться на приём</a>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+                           <!-- SIV+ Прайс лабораторных исследований из файла «МЦ КИБ.csv»: 1 948 позиций -->
+            <div class="price-list" id="price-list">
+                <div class="price-list__header">
+                    <h3 class="price-list__title">Прайс лабораторных исследований</h3>
+                    <p class="price-list__subtitle">1 948 позиций из переданного прайса: код, стоимость и срок выполнения. Для записи и уточнения звоните <a href="tel:+73537350003">+7 (3537) 35-00-03</a>.</p>
+                </div>
+                <div class="price-list__tools">
+                    <label class="price-search" for="price-search">
+                        <span class="price-search__label">Поиск по названию, коду, сроку или цене</span>
+                        <input id="price-search" type="search" placeholder="Например, ТТГ, 06-029 или 1440" autocomplete="off" aria-controls="price-categories" aria-describedby="price-search-status">
+                    </label>
+                    <p class="price-list__status" id="price-search-status" aria-live="polite">Всего 1 948 позиций.</p>
+                </div>
+                <div class="price-categories" id="price-categories" aria-busy="true">
+                    <noscript><p class="price-list__empty">Для просмотра прайса включите JavaScript или позвоните по телефону <a href="tel:+73537350003">+7 (3537) 35-00-03</a>.</p></noscript>
+                </div>
+                <p class="price-list__empty" id="price-search-empty" hidden>По вашему запросу ничего не найдено. Проверьте написание или измените запрос.</p>
+             
+            </div>
+            <!-- SIV~ -->
+     <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <!-- <span class="logo__icon"><i class="fa-solid fa-staff-snake"></i></span>
+                    <div class="logo__text">
+                        <span class="logo__title">КиБ</span>
+                        <span class="logo__subtitle">Медицинский центр</span>
+                    </div> -->
+            <img src="../images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+
+                </a>
+                <p>Врачи, которые живут и работают в вашем городе</p>
+            </div>
+            <div class="footer__links">
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="#specialists">Терапевт</a></li>
+                    <li><a href="#specialists">Невролог</a></li>
+                    <!-- SIV+ ДОБАВЛЕНЫ: Эндокринолог, Травматолог, УЗИ -->
+                    <li><a href="#specialists">Эндокринолог</a></li>
+                    <li><a href="#specialists">Травматолог-ортопед</a></li>
+                    <li><a href="#procedures">УЗИ диагностика</a></li>
+                    <!-- SIV~ -->
+                    <!-- SIV+ УДАЛЁН: Педиатр -->
+                    <!-- <li><a href="#specialists">Педиатр</a></li> -->
+                    <!-- SIV~ -->
+                    <li><a href="#procedures">Процедурный кабинет</a></li>
+                </ul>
+            </div>
+            <div class="footer__links">
+                <h4>Пациентам</h4>
+                <ul>
+                    <li><a href="#procedures">Цены</a></li>
+                    <!-- SIV+ Дополнены ссылки на разделы акций, симптомов и лицензии -->
+                    <li><a href="#sale">Акции</a></li>
+                    <li><a href="#symptoms">К кому обратиться по симптомам</a></li>
+                    <li><a href="#license">Лицензия и документы</a></li>
+                    <!-- SIV~ -->
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__social">
+                <h4>Свяжитесь с нами</h4>
+                <div class="social-links">
+                    <!-- SIV+ Социальные сети: MAX (официальный знак, монохром, currentColor), Одноклассники, ВКонтакте -->
+                    <a href="https://max.ru/join/7bw8VTGzlQnMw1NtPmfU-nCfPFy2UqoZd1546-3zHPE" target="_blank" rel="noopener noreferrer" aria-label="MAX"><svg class="social-links__max" width="20" height="20" viewBox="0 0 1000 1000" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M508.211 878.328c-75.007 0-109.864-10.95-170.453-54.75-38.325 49.275-159.686 87.783-164.979 21.9 0-49.456-10.95-91.248-23.36-136.873-14.782-56.21-31.572-118.807-31.572-209.508 0-216.626 177.754-379.597 388.357-379.597 210.785 0 375.947 171.001 375.947 381.604.707 207.346-166.595 376.118-373.94 377.224m3.103-571.585c-102.564-5.292-182.499 65.7-200.201 177.024-14.6 92.162 11.315 204.398 33.397 210.238 10.585 2.555 37.23-18.98 53.837-35.587a189.8 189.8 0 0 0 92.71 33.032c106.273 5.112 197.08-75.794 204.215-181.95 4.154-106.382-77.67-196.486-183.958-202.574Z"/></svg></a>
+                    <a href="https://ok.ru/group/70000053690931" target="_blank" rel="noopener noreferrer" aria-label="Одноклассники"><i class="fa-brands fa-odnoklassniki"></i></a>
+                    <a href="https://vk.com/kib_orsk" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте"><i class="fa-brands fa-vk"></i></a>
+                    <!-- SIV~ -->
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <!-- SIV+ Реквизиты и лицензия в подвале -->
+                <p>&copy; 2026 ООО «Медицинский центр КИБ» (ООО «МЦКБ») · ИНН 5614092059 · ОГРН 1265600001930</p>
+                <p class="footer__license">Лицензия № Л041-01022-56/08453026 от 26.11.2026 · Минздрав Оренбургской области · <a href="#license">Лицензия и документы</a></p>
+                <!-- SIV~ -->
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
