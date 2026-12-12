@@ -9,11 +9,14 @@ console.log('priceList.js loaded');
     const priceContainer = document.getElementById('price-categories');
 
     if (priceSearch && priceStatus && priceContainer) {
-        // При обновлении цен увеличьте версию, чтобы браузер и CDN не отдали старый файл.
-        const PRICE_DATA_URL = '../data/prices.json?v=1';
+        // SIV+ Один скрипт обслуживает лабораторный прайс и отдельный список цен УЗИ.
+        // data-source задаётся на контейнере; если его нет, используется прайс анализов.
+        const dataSource = priceContainer.dataset.source || '../data/prices.json?v=1';
+        const PRICE_DATA_URL = new URL(dataSource, document.baseURI).href;
         const SEARCH_DELAY_MS = 150;
         const REVIEW_NOTE = 'В исходном файле цена указана как 0,00 руб.; проверьте значение.';
         const PHONE_LINK = '<a href="tel:+73537350003">+7 (3537) 35-00-03</a>';
+        // SIV~
 
         const numberFormat = new Intl.NumberFormat('ru-RU');
         const normalize = value => value
@@ -37,19 +40,21 @@ console.log('priceList.js loaded');
             return `${count} ${word}`;
         };
 
+        // SIV+ Срок не обязателен для УЗИ; примечание к цене может задаваться отдельно в JSON.
         const rowHtml = item => {
             const priceAttrs = item.review
-                ? ` class="price-row__price price-row__price--review" title="${REVIEW_NOTE}"`
+                ? ` class="price-row__price price-row__price--review" title="${escapeHtml(item.reviewNote || REVIEW_NOTE)}"`
                 : ' class="price-row__price"';
             return '<div class="price-row">'
                 + `<div class="price-row__name">${escapeHtml(item.name)}</div>`
                 + '<div class="price-row__meta">'
                 + `<span class="price-row__code">Код ${escapeHtml(item.code)}</span>`
-                + `<span class="price-row__term">Срок: ${escapeHtml(item.term)}</span>`
+                + (item.term ? `<span class="price-row__term">Срок: ${escapeHtml(item.term)}</span>` : '')
                 + '</div>'
                 + `<div${priceAttrs}>${priceLabel(item)}</div>`
                 + '</div>';
         };
+        // SIV~
 
         const categoryHtml = (category, index) => `<details class="price-category" id="${escapeHtml(category.id)}"${index === 0 ? ' open' : ''}>`
             + `<summary class="price-category__summary"><span>${escapeHtml(category.title)}</span>`
@@ -91,7 +96,7 @@ console.log('priceList.js loaded');
                 if (indexed) return;
                 categories.forEach(category => category.items.forEach(item => {
                     item.searchText = normalize(
-                        `${item.name} Код ${item.code} Срок: ${item.term} ${priceLabel(item)} ${item.price}`
+                        `${item.name} Код ${item.code} Срок: ${item.term || ''} ${priceLabel(item)} ${item.price}`
                     );
                 }));
                 indexed = true;

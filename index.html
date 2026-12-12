@@ -15,30 +15,41 @@
     <!-- SIV+ Возвращено исходное подключение без новых файлов -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="icon" href="images/logoico.ico" type="image/x-icon">
-    <script src="js/script.js?v=6" defer></script>
+    <!-- SIV~ -->
+    <!-- SIV+ Скрипты с defer: меню и взаимодействия готовы после разбора страницы -->
+    <!-- SIV+ Прайсы вынесены в отдельные JSON и обслуживаются общим скриптом. -->
+    <script src="js/priceList.js?v=7" defer></script>
+    <script src="js/script.js?v=7" defer></script>
+    <!-- SIV~ -->
     <!-- SIV~ -->
 </head>
 <body>
+
     <!-- Шапка -->
     <header class="header">
         <div class="container header__container">
-            <a href="#" class="logo">               
-            <img src="images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+            <a href="#" class="logo">
+                <!-- <span class="logo__icon"><i class="fa-solid fa-staff-snake"></i></span>
+                <div class="logo__text">
+                    <span class="logo__title">КиБ</span>
+                    <span class="logo__subtitle">Медицинский центр</span>
+                </div> -->
+            <img src="images/logo.png" alt="КиБ Медицинский центр" class="logo__image">
             </a>
-            <nav class="nav">
-                <!-- SIV+ Навигация с разделами: услуги и цены, врачи, акции, симптомы, контакты -->
+            <nav class="nav" id="site-navigation" aria-label="Основная навигация">
+                <!-- SIV+ Навигация с отдельными страницами прайса и симптомов -->
                 <ul class="nav__list">
                     <li><a href="#procedures" class="nav__link">Услуги</a></li>
                     <li><a href="./pages/price.html" class="nav__link">Цены</a></li>
                     <li><a href="#specialists" class="nav__link">Врачи</a></li>
-                    <!-- <li><a href="#sale" class="nav__link">Акции</a></li> -->
                     <li><a href="./pages/symptoms.html" class="nav__link">Симптомы</a></li>
                     <li><a href="#contacts" class="nav__link">Контакты</a></li>
                 </ul>
                 <!-- SIV~ -->
             </nav>
+            <button class="nav-backdrop" type="button" aria-label="Закрыть меню" tabindex="-1" hidden></button>
             <a href="tel:+73537350003" class="btn btn--primary header__btn">Записаться на приём</a>
-            <button class="burger" aria-label="Открыть меню">
+            <button class="burger" type="button" aria-label="Открыть меню" aria-controls="site-navigation" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
         </div>
@@ -88,6 +99,43 @@
         </div>
     </section>
 
+    <!-- Главный экран старый вариант -->
+    <!-- <setction class="hero">
+         <div class="slider">
+
+        <div class="slide active">
+            <img src="images/slide1.jpg" alt="">
+            <div class="slide__content">
+                <h2>Современный медицинский центр</h2>
+                <p>Профессиональная помощь и забота о вашем здоровье каждый день.</p>
+                <a href="#" class="btn">Записаться</a>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/slide2.jpg" alt="">
+            <div class="slide__content">
+                <h2>Капельницы и восстановление</h2>
+                <p>Эффективные процедуры для энергии и укрепления организма.</p>
+                <a href="#" class="btn">Подробнее</a>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/slide3.jpg" alt="">
+            <div class="slide__content">
+                <h2>Опытные специалисты</h2>
+                <p>Индивидуальный подход и современные методы лечения.</p>
+                <a href="#" class="btn">Наши врачи</a>
+            </div>
+        </div>
+
+        <button class="slider-btn prev">&#10094;</button>
+        <button class="slider-btn next">&#10095;</button>
+
+    </div>
+    </setction> -->
+
     <!-- Специалисты -->
     <section class="specialists section" id="specialists">
         <div class="container">
@@ -101,7 +149,7 @@
                     <img class="specialist-card__photo" src="images/doctor-therapist.jpg" alt="Терапевт — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Терапевт</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value">Анфалова Анастасия Сергеевна</strong></p>
+                    <p class="specialist-card__name"><strong class="specialist-card__name-value">Анфалова Анастасия Сергеевна</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">Диагностика и лечение хронических и острых заболеваний. Комплексное наблюдение пациента от первого визита до выздоровления. При необходимости — направление к узким специалистам.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
@@ -110,7 +158,7 @@
                     <img class="specialist-card__photo" src="images/doctor-neurologist.jpg" alt="Невролог — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Невролог</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value">Малиханова Виталия Константиновна</strong></p>
+                    <p class="specialist-card__name"><strong class="specialist-card__name-value">Малиханова Виталия Константиновна</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">Лечение головных болей, головокружений, нарушений сна и болей в спине. Медикаментозные блокады. Индивидуальный подбор терапии для каждого пациента.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
@@ -119,7 +167,7 @@
                     <img class="specialist-card__photo" src="images/doctor-endocrinologist.jpg" alt="Эндокринолог — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Эндокринолог</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value">Хрипунова Сауле Амержановна</strong></p>
+                    <p class="specialist-card__name"><strong class="specialist-card__name-value">Хрипунова Сауле Амержановна</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">Диагностика и лечение заболеваний щитовидной железы, сахарного диабета и гормональных нарушений. Подбор терапии, контроль гормонов, профилактика осложнений.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
@@ -128,7 +176,7 @@
                     <img class="specialist-card__photo" src="images/doctor-traumatologist.jpg" alt="Травматолог-ортопед — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Травматолог-ортопед</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value">Нурумов Марат Хайрлбекович</strong></p>
+                    <p class="specialist-card__name"><strong class="specialist-card__name-value">Нурумов Марат Хайрлбекович</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">Диагностика и лечение травм, переломов, вывихов и заболеваний опорно-двигательного аппарата. Помощь при ушибах, растяжениях и болях в суставах. Реабилитация.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
@@ -137,7 +185,7 @@
                     <img class="specialist-card__photo" src="images/doctor-ultrasound.jpg" alt="Врач ультразвуковой диагностики — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Врач ультразвуковой диагностики</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value">Жумагулов Дастан Дауренбекович</strong></p>
+                    <p class="specialist-card__name"><strong class="specialist-card__name-value">Жумагулов Дастан Дауренбекович</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">УЗИ брюшной полости, щитовидной железы, органов малого таза, сосудов и суставов. Эхокардиография (ЭхоКГ). Описание и заключение в день обращения.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
@@ -146,13 +194,13 @@
                     <img class="specialist-card__photo" src="images/doctor-nurse.jpg" alt="Процедурный кабинет — иллюстрация" width="150" height="150" loading="lazy">
                     <h3 class="specialist-card__title">Процедурный кабинет</h3>
                     <!-- SIV+ Временный шаблон ФИО; замените на данные сотрудника -->
-                    <p class="specialist-card__name"><span class="specialist-card__name-label"></span><strong class="specialist-card__name-value"></strong></p>
+                    <p class="specialist-card__name"><span class="specialist-card__name-label">Процедурная медсестра</span><strong class="specialist-card__name-value">ФИО уточняется</strong></p>
                     <!-- SIV~ -->
                     <p class="specialist-card__desc">Инфузионная терапия, дезинтоксикация, внутримышечные и внутривенные инъекции, забор анализов. Быстро, безболезненно, под контролем опытной медсестры.</p>
                     <a href="tel:+73537350003" class="btn btn--link">Записаться <i class="fa-solid fa-chevron-right"></i></a>
                 </div>
                 <!-- SIV~ -->
-                <p class="specialists__note"></p>
+                <p class="specialists__note"><!-- SIV+ -->Иллюстрации специалистов, не фотографии сотрудников. Перед визитом уточняйте по телефону график и наличие нужного специалиста.<!-- SIV~ --></p>
             </div>
         </div>
     </section>
@@ -199,8 +247,6 @@
             </div>
         </div>
 
- 
-    </section>
 
     <!-- SIV+ Окошко со списком УЗИ: открывается по центру экрана, закрывается крестиком, по Esc и по клику на затемнение -->
     <div class="uzi-modal-overlay" id="uzi-modal-overlay" hidden>
@@ -244,7 +290,74 @@
     <!-- SIV~ -->
 
 
-    
+    <!-- SIV+ Невидимый якорь для ссылок «Акции», пока карточки отключены. -->
+    <div id="sale" aria-hidden="true"></div>
+    <!-- SIV~ -->
+    <!-- SIV+ Раздел «Акции» вместе с карточками временно оставлен в комментарии по запросу. -->
+    <!--
+    <section class="sale section" id="sale">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Акции</h2>
+                <p class="section-subtitle">Специальные предложения — просто позвоните и запишитесь по телефону</p>
+            </div>
+            <div class="sale__grid">
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">Диагностика головной боли</h3>
+                    <p class="sale-card__desc">Невролог + ЭКГ и консультация по результатам</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">2 000 ₽</span><span class="sale-card__price-old">3 000 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-wave-square" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">Нейрочекап: сосуды головы и шеи</h3>
+                    <p class="sale-card__desc">УЗДГ брахиоцефальных артерий и сосудов головы + заключение врача</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">3 500 ₽</span><span class="sale-card__price-old">4 800 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-dna" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">Здоровая щитовидная железа</h3>
+                    <p class="sale-card__desc">УЗИ щитовидной железы с допплером + ТТГ в клинике</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">1 900 ₽</span><span class="sale-card__price-old">2 050 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">Комплекс «Витамины и микроэлементы»</h3>
+                    <p class="sale-card__desc">18 показателей от лаборатории Helix с расшифровкой терапевта</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">6 900 ₽</span><span class="sale-card__price-old">8 500 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-bone" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">УЗИ суставов со скидкой</h3>
+                    <p class="sale-card__desc">Любой один сустав: плечевой, коленный, локтевой, голеностопный, тазобедренный</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">2 900 ₽</span><span class="sale-card__price-old">3 400 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+                <div class="sale-card">
+                    <div class="sale-card__icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+                    <h3 class="sale-card__title">Первичная консультация терапевта</h3>
+                    <p class="sale-card__desc">Осмотр, план обследования и назначение анализов в день обращения</p>
+                    <div class="sale-card__prices"><span class="sale-card__price-new">1 200 ₽</span><span class="sale-card__price-old">1 500 ₽</span></div>
+                    <p class="sale-card__terms">Акция действует до 31.01.2027. Запись по телефону.</p>
+                    <a href="tel:+73537350003" class="btn btn--outline sale-card__btn">Записаться по телефону</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+    <!-- SIV~ -->
+
+    <!-- SIV+ Раздел симптомов вынесен на отдельную страницу: ./pages/symptoms.html. -->
+    <!-- SIV~ -->
 
     <!-- Призыв к действию -->
     <section class="cta section cta__section">
@@ -256,7 +369,7 @@
             </div>
             <div class="cta__visual">
                 <!-- <i class="fa-solid fa-hand-holding-medical cta__icon"></i> -->
-                 <img src="images/help.png" alt="" class="cta__img" width="512" height="512" loading="lazy" decoding="async">
+                 <img src="images/help.png" alt="" class="cta__img">
             </div>
         </div>
     </section>
@@ -298,13 +411,13 @@
                         <i class="fa-solid fa-envelope"></i>
                     </div>
                     <h3>Почта</h3>
-                    <a href="/cdn-cgi/l/email-protection#d3beb0b8bab193aab2bdb7b6abfda1a6"><span class="__cf_email__" data-cfemail="b6dbd5dddfd4f6cfd7d8d2d3ce98c4c3">[email&#160;protected]</span></a>
+                    <a href="mailto:mckib@yandex.ru">mckib@yandex.ru</a>
                     <span>Для предложений и вопросов</span>
                 </div>
             </div>
             <!-- SIV+ Карта проезда с документами -->
             <div class="map-embed">
-                <iframe title="Карта проезда: г. Орск, ул. Краматорская, 48" src="https://yandex.ru/map-widget/v1/?ll=58.494,51.219&amp;z=15&amp;l=map&amp;pt=58.494,51.219,pm2rdm" width="100%" height="380" frameborder="0" allowfullscreen loading="lazy"></iframe>
+                <iframe title="Карта проезда: г. Орск, ул. Краматорская, 48" src="https://yandex.ru/map-widget/v1/?ll=51.220410,58.475474&amp;z=15&amp;l=map&amp;pt=58.494,51.219,pm2rdm" width="100%" height="380" frameborder="0" allowfullscreen loading="lazy"></iframe>
                 <p class="map-embed__caption">г. Орск, ул. Краматорская, 48, помещение 2/2 — <a href="https://yandex.ru/maps/?text=Орск+ул+Краматорская+48" target="_blank" rel="noopener noreferrer">открыть в Яндекс Картах</a></p>
             </div>
             <!-- SIV~ -->
@@ -342,7 +455,7 @@
                         <span class="logo__title">КиБ</span>
                         <span class="logo__subtitle">Медицинский центр</span>
                     </div> -->
-            <img src="images/logo.png" alt="КиБ Медицинский центр" class="logo__image" width="1280" height="854" decoding="async">
+            <img src="images/logo.png" alt="КиБ Медицинский центр" class="logo__image">
 
                 </a>
                 <p>Врачи, которые живут и работают в вашем городе</p>
@@ -366,10 +479,10 @@
             <div class="footer__links">
                 <h4>Пациентам</h4>
                 <ul>
-                    <li><a href="#procedures">Цены</a></li>
+                    <li><a href="./pages/price.html#price-list">Цены</a></li>
                     <!-- SIV+ Дополнены ссылки на разделы акций, симптомов и лицензии -->
                     <li><a href="#sale">Акции</a></li>
-                    <li><a href="#symptoms">К кому обратиться по симптомам</a></li>
+                    <li><a href="./pages/symptoms.html">К кому обратиться по симптомам</a></li>
                     <li><a href="#license">Лицензия и документы</a></li>
                     <!-- SIV~ -->
                     <li><a href="#contacts">Контакты</a></li>
@@ -391,10 +504,14 @@
                 <!-- SIV+ Реквизиты и лицензия в подвале -->
                 <p>&copy; 2026 ООО «Медицинский центр КИБ» (ООО «МЦКБ») · ИНН 5614092059 · ОГРН 1265600001930</p>
                 <p class="footer__license">Лицензия № Л041-01022-56/08453026 от 26.11.2026 · Минздрав Оренбургской области · <a href="#license">Лицензия и документы</a></p>
+                <!-- SIV+ Виджет онлайн-записи Medflex -->
+                <div id="medflexRoundWidgetData" data-src="https://booking.medflex.ru/?user=e7839bff07c7b8f6dc1618ae46a324b2&amp;isRoundWidget=true"></div>
+                <script defer src="https://booking.medflex.ru/components/round/round_widget_button.js" charset="utf-8"></script>
                 <!-- SIV~ -->
+                <!-- SIV~ Завершение блока реквизитов подвала. -->
             </div>
         </div>
     </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65b21796f262ca7',t:'MTc5NjU1ODQzMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65b21796f262ca7',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
