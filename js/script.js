@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // SIV+ Исправлены якоря между страницами, мобильное меню, модальное окно,
     // поиск по лабораторным и УЗИ-ценам, а также фильтр симптомов.
     const body = document.body;
     const burger = document.querySelector('.burger');
